@@ -1,0 +1,17 @@
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.venv/
+.vscode/
+.idea/
+icv83551/datasets/cifar-10-batches-py/
+icv83551/datasets/coco_captioning/
+*.npz
+*.tar.gz
+*.zip
+*.h5
+# Cython build outputs (rebuilt with: cd icv83551 && python setup.py build_ext --inplace)
+icv83551/build/
+icv83551/im2col_cython.c
+*.so
+*.o
